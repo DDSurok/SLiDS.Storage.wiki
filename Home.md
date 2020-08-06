@@ -8,3 +8,7 @@ SLiDS can be used for quick access to data. Data can be placed in an SQL databas
 
 * .NET Statdard 2.1
 * System.Data.SqlClient 4.8.1
+
+## Links
+
+[Criteria](https://github.com/DDSurok/SLiDS.Storage/wiki/Criteria)
