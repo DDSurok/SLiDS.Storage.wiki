@@ -11,4 +11,5 @@ SLiDS can be used for quick access to data. Data can be placed in an SQL databas
 
 ## Links
 
+[Interfaces](https://github.com/DDSurok/SLiDS.Storage/wiki/Interfaces)
 [Criteria](https://github.com/DDSurok/SLiDS.Storage/wiki/Criterias)
