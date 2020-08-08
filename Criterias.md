@@ -5,8 +5,11 @@
 * EmptyCriteria - Implimentation is empty criteria. The SQL WHERE-expression inserted expression "1 = 1". Simple access is performed as follows: var criteria = ICriteria.Empty
 * OrCriteria - ... TODO
 * AndCriteria - ... TODO
+* LtCriteria - ... TODO
 * EqCriteria - ... TODO
+* GtCriteria - ... TODO
 * InCriteria - ... TODO
+* BetweenCriteria - ... TODO
 * LikeCriteria - ... TODO
 * NotLikeCriteria - ... TODO
 
